@@ -2,14 +2,11 @@ Hi, I'm Ashwini
 
 Product Manager with 9+ years leading cross-functional teams across healthcare SaaS and fintech infrastructure. On the side: rapid full-stack prototyping, mapping public data schemas, and a few products I built because I wanted them to exist.
 
-I deeply understand clinical and operational dynamics, which allows me to focus intensely on the user journey when identifying critical system gaps. Master of Healthcare Administration (MHA) from UNC Chapel Hill. Deeply technical and AI-forward: leveraging Claude Code and Cursor by default for schema interrogation and agentic pipelines.
+I understand clinical and operational dynamics, which allows me to focus intensely on the user journey when identifying critical system gaps. Master of Healthcare Administration (MHA) from UNC Chapel Hill. 
 
 [Portfolio](https://ash-uncovers-growth.lovable.app/about) | [LinkedIn](https://www.linkedin.com/in/ash-uncmha)
 
 ### Projects
-
-#### PropTech Interoperability: Automated Loan Pipeline
-Built an integrated data matching engine connecting live property listing streams directly with mortgage underwriting logic. Built to demonstrate how decoupled open data standards can streamline real estate transactions. Fully modular architecture designed to eliminate duplicate fields and handle automated rules logic across complex financial infrastructure.
 
 #### Biomarker Analysis & Risk Calculator
 A zero-to-one health toolkit that translates clinical risk logic into structured data flows to calculate biological age using blood-based biomarkers. Built using an AI-assisted full-stack development platform to map public health data schemas, process predictive domain logic, and rapidly validate a live product pilot.
