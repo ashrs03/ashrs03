@@ -1,6 +1,6 @@
 Hi, I'm Ashwini
 
-Product Manager with 9+ years leading cross-functional teams across healthcare SaaS and fintech infrastructure. On the side: rapid full-stack prototyping, mapping public data schemas, and a few products I built because I wanted them to exist.
+Product Manager with 9+ years experience leading cross-functional teams across healthcare SaaS and fintech infrastructure. On the side: rapid full-stack prototyping, mapping public data schemas, and a few products I built because I wanted them to exist.
 
 I understand clinical and operational dynamics, which allows me to focus intensely on the user journey when identifying critical system gaps. Master of Healthcare Administration (MHA) from UNC Chapel Hill. 
 
